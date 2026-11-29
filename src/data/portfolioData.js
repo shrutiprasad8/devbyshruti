@@ -40,41 +40,37 @@ export const education = [
 ];
 
 export const skills = {
-  languages: ["JavaScript", "Python", "Java", "C/C++", "HTML", "CSS"],
-  frontend: ["React.js", "Tailwind CSS", "Framer Motion", "Vite", "Responsive Design"],
+  languages: ["JavaScript", "Python", "Java", "HTML", "CSS"],
+  frontend: ["React.js", "Tailwind CSS", "Vite", "Responsive Design"],
   backend: ["Node.js", "Express.js", "REST APIs"],
-  databases: ["MongoDB", "MySQL", "Firebase"],
-  tools: ["Git", "GitHub", "VS Code", "Postman", "Vercel", "Netlify"],
+  databases: ["MongoDB", "MySQL", "PostgreSQL"],
+  tools: ["Git", "GitHub", "VS Code", "Postman", "Vercel"],
 };
 
 export const projects = [
-  // ----------------------------------------------------------------
-  // Replace these with your actual projects.
-  // Only add GitHub/demo links if the repos/sites are real and public.
-  // ----------------------------------------------------------------
   {
     id: 1,
-    title: "[Project Name]",
-    description: "A brief, honest description of what this project does and why you built it. Keep it 1–2 sentences.",
-    techStack: ["React", "Node.js", "MongoDB"],
+    title: "Bookora",
+    description: "An all-in-one booking platform enabling users to book flights, hotels, buses, and food delivery from a unified portal with personalized profiles.",
+    techStack: ["JavaScript", "Vite", "Tailwind CSS"],
     features: [
-      "Feature or capability of the project",
-      "Another key functionality",
-      "Something technically interesting you implemented",
+      "All-in-one service discovery for travel, stays, and dining",
+      "Comprehensive booking management with live status tracking and cancellations",
+      "Seamless and responsive user experience optimized across mobile and desktop",
     ],
-    github: null,         // Set to your GitHub repo URL if public, e.g. "https://github.com/you/repo"
-    liveDemo: null,       // Set to live URL if deployed, e.g. "https://myproject.vercel.app"
-    status: "completed",  // "completed" | "in-progress"
+    github: null,
+    liveDemo: null,
+    status: "completed",
   },
   {
     id: 2,
-    title: "[Project Name]",
-    description: "A brief, honest description of what this project does and why you built it.",
-    techStack: ["React", "Firebase", "Tailwind CSS"],
+    title: "MoneyMentor",
+    description: "An intelligent personal finance platform to manage expenses, design custom budgets, and track investments with an integrated AI-powered assistant.",
+    techStack: ["Django", "MongoDB", "OpenAI"],
     features: [
-      "Feature or capability of the project",
-      "Another key functionality",
-      "A specific challenge you solved",
+      "Personalized financial insights and comprehensive transaction management",
+      "AI-driven assistant to guide informed budgeting and financial decision-making",
+      "Centralized expense and multi-asset investment portfolio tracking",
     ],
     github: null,
     liveDemo: null,
@@ -82,13 +78,13 @@ export const projects = [
   },
   {
     id: 3,
-    title: "[Project Name]",
-    description: "A brief, honest description of what this project does and why you built it.",
-    techStack: ["Python", "Flask", "MySQL"],
+    title: "FinSight",
+    description: "A streamlined personal finance application designed to organize financial holdings and monitor investment activities through an intuitive interface.",
+    techStack: ["TypeScript", "Docker", "JWT"],
     features: [
-      "Feature or capability of the project",
-      "Another key functionality",
-      "What you learned building this",
+      "Centralized tracking and real-time monitoring of investment portfolio performance",
+      "Secure authentication and user session management powered by JWT",
+      "Containerized deployment architecture ensuring consistent environments with Docker",
     ],
     github: null,
     liveDemo: null,
