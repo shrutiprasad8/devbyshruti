@@ -1,0 +1,89 @@
+/* ─── Neue Montreal Font Import ─── */
+@import url("https://fonts.cdnfonts.com/css/neue-montreal");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap");
+
+@import "tailwindcss";
+
+/* ─── Custom Botanical Sage & Blossom Palette ─── */
+:root {
+  /* Exact extracted shades from user's palette */
+  --blossom-pink: #F6E3EA;
+  --warm-cream: #FEFAF3;
+  --soft-sage: #B9D0B5;
+  --deep-sage: #85A383;
+  --forest-green: #3D5A3B;
+  --deep-forest: #233921;
+
+  /* Theme mapping */
+  --bg-primary: #FEFAF3;
+  --bg-card: #FFFFFF;
+  --text-main: #233921;
+  --text-muted: #5C755A;
+  --border-soft: rgba(133, 163, 131, 0.28);
+  --grid-line: rgba(133, 163, 131, 0.09);
+}
+
+/* ─── Custom Base Styles with Neue Montreal & Generous Typography ─── */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--warm-cream);
+    color: var(--text-main);
+    font-family: "Neue Montreal", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 16.5px;
+  }
+
+  body {
+    background-color: var(--warm-cream);
+    color: var(--text-main);
+    font-family: "Neue Montreal", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* Custom selection in dominant sage green */
+  ::selection {
+    background-color: #B9D0B5;
+    color: #233921;
+  }
+
+  /* Smooth sage scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #FEFAF3;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #B9D0B5;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #85A383;
+  }
+}
+
+/* ─── Typography Utility Classes ─── */
+.font-display {
+  font-family: "Neue Montreal", "Plus Jakarta Sans", system-ui, sans-serif;
+  letter-spacing: -0.025em;
+}
+
+.font-serif-italic {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-style: italic;
+}
+
+.font-mono-tech {
+  font-family: "Neue Montreal", system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* ─── Dominant Sage Blueprint Grid ─── */
+.sage-grid {
+  background-size: 36px 36px;
+  background-image: 
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+}
