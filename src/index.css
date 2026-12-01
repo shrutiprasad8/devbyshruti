@@ -1,89 +1,100 @@
-/* ─── Neue Montreal Font Import ─── */
+/* ─── Fonts Import: Neue Montreal + Editorial Display Serif ─── */
 @import url("https://fonts.cdnfonts.com/css/neue-montreal");
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 
 @import "tailwindcss";
 
-/* ─── Custom Botanical Sage & Blossom Palette ─── */
+/* ─── Image 3 Color Palette (#34495e, #9b59b6, #3498db, #2ecc71, #1abc9c) ─── */
 :root {
-  /* Exact extracted shades from user's palette */
-  --blossom-pink: #F6E3EA;
-  --warm-cream: #FEFAF3;
-  --soft-sage: #B9D0B5;
-  --deep-sage: #85A383;
-  --forest-green: #3D5A3B;
-  --deep-forest: #233921;
+  --slate: #34495e;
+  --amethyst: #9b59b6;
+  --cerulean: #3498db;
+  --emerald: #2ecc71;
+  --turquoise: #1abc9c;
 
-  /* Theme mapping */
-  --bg-primary: #FEFAF3;
-  --bg-card: #FFFFFF;
-  --text-main: #233921;
-  --text-muted: #5C755A;
-  --border-soft: rgba(133, 163, 131, 0.28);
-  --grid-line: rgba(133, 163, 131, 0.09);
+  --bg-light: #f4f8fb;
+  --bg-surface: #ffffff;
+  --text-main: #34495e;
+  --text-muted: #546a7e;
 }
 
-/* ─── Custom Base Styles with Neue Montreal & Generous Typography ─── */
 @layer base {
   html {
     scroll-behavior: smooth;
-    background-color: var(--warm-cream);
+    background-color: var(--bg-light);
     color: var(--text-main);
-    font-family: "Neue Montreal", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: "Neue Montreal", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     font-size: 16.5px;
   }
 
+  @media (min-width: 1024px) {
+    html {
+      scroll-snap-type: y proximity;
+    }
+  }
+
   body {
-    background-color: var(--warm-cream);
+    background-color: var(--bg-light);
     color: var(--text-main);
-    font-family: "Neue Montreal", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: "Neue Montreal", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
   }
 
-  /* Custom selection in dominant sage green */
   ::selection {
-    background-color: #B9D0B5;
-    color: #233921;
+    background-color: #1abc9c;
+    color: #ffffff;
   }
 
-  /* Smooth sage scrollbar */
   ::-webkit-scrollbar {
     width: 6px;
   }
   ::-webkit-scrollbar-track {
-    background: #FEFAF3;
+    background: #eef4f8;
   }
   ::-webkit-scrollbar-thumb {
-    background: #B9D0B5;
+    background: linear-gradient(180deg, #3498db, #1abc9c);
     border-radius: 9999px;
   }
   ::-webkit-scrollbar-thumb:hover {
-    background: #85A383;
+    background: #34495e;
   }
 }
 
-/* ─── Typography Utility Classes ─── */
+.font-editorial {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
 .font-display {
   font-family: "Neue Montreal", "Plus Jakarta Sans", system-ui, sans-serif;
   letter-spacing: -0.025em;
 }
 
-.font-serif-italic {
-  font-family: "Instrument Serif", Georgia, serif;
-  font-style: italic;
+/* ─── Diagonal Split Clip-Paths for Hero (Image 1 Layout) ─── */
+.hero-split-left {
+  clip-path: polygon(0 0, 100% 0, 100% 56%, 0 62%);
 }
 
-.font-mono-tech {
-  font-family: "Neue Montreal", system-ui, sans-serif;
-  letter-spacing: 0.02em;
+.hero-split-right {
+  clip-path: polygon(0 62%, 100% 56%, 100% 100%, 0 100%);
 }
 
-/* ─── Dominant Sage Blueprint Grid ─── */
-.sage-grid {
+@media (min-width: 1024px) {
+  .hero-split-left {
+    clip-path: polygon(0 0, 61% 0, 44% 100%, 0 100%);
+  }
+
+  .hero-split-right {
+    clip-path: polygon(61% 0, 100% 0, 100% 100%, 44% 100%);
+  }
+}
+
+/* ─── Subtle atmospheric blueprint grid ─── */
+.palette-grid {
   background-size: 36px 36px;
-  background-image: 
-    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+  background-image:
+    linear-gradient(to right, rgba(52, 73, 94, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(52, 73, 94, 0.05) 1px, transparent 1px);
 }

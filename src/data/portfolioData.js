@@ -39,6 +39,29 @@ export const education = [
   },
 ];
 
+export const certifications = [
+  {
+    title: "Java Full Stack Developer",
+    date: "July 2026",
+    accent: "#3498db",
+  },
+  {
+    title: "AWS Cloud Practitioner Essentials",
+    date: "Jul 2025",
+    accent: "#1abc9c",
+  },
+  {
+    title: "Deloitte – Data Analytics Job Simulation",
+    date: "Jun 2025",
+    accent: "#9b59b6",
+  },
+  {
+    title: "Forage – AWS APAC Solutions Architecture",
+    date: "Apr 2025",
+    accent: "#2ecc71",
+  },
+];
+
 export const skills = {
   languages: ["JavaScript", "Python", "Java", "HTML", "CSS"],
   frontend: ["React.js", "Tailwind CSS", "Vite", "Responsive Design"],

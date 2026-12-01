@@ -23,7 +23,7 @@ export function ScrollToTop() {
           transition={{ duration: 0.2 }}
           onClick={scrollToTop}
           aria-label="Scroll to top"
-          className="fixed bottom-6 right-6 z-50 p-3 rounded-full border border-[#85A383]/40 bg-[#FEFAF3] text-[#233921] shadow-sm hover:bg-[#85A383] hover:text-[#FEFAF3] transition-all cursor-pointer"
+          className="fixed bottom-6 right-6 z-50 p-3 rounded-full border border-[#3498db]/30 bg-white text-[#34495e] shadow-md hover:bg-[#1abc9c] hover:text-white hover:border-[#1abc9c] transition-all cursor-pointer"
         >
           <ArrowUp size={16} />
         </motion.button>
